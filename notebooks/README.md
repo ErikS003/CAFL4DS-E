@@ -1,14 +1,17 @@
-# Selected notebooks
+# Research notebooks
 
-- [154_paired_mpc_plans](selected/154_paired_mpc_plans.ipynb)
-- [153_loss_constrained_bank](selected/153_loss_constrained_bank.ipynb)
-- [152_rolling_bank_controller](selected/152_rolling_bank_controller.ipynb)
-- [151_replay_health_controller](selected/151_replay_health_controller.ipynb)
-- [150_sustained_health_replay](selected/150_sustained_health_replay.ipynb)
-- [149_health_loss_bank_objective](selected/149_health_loss_bank_objective.ipynb)
-- [00_ssl_filter_session_findings](selected/00_ssl_filter_session_findings.ipynb)
-- [02_health_regression_history](selected/02_health_regression_history.ipynb)
-- [09_health_prediction_regressions](selected/09_health_prediction_regressions.ipynb)
-- [68_single_image_filter_factorial](selected/68_single_image_filter_factorial.ipynb)
-- [91_single_image_selected_metrics](selected/91_single_image_selected_metrics.ipynb)
-- [97_single_image_online_j_forward](selected/97_single_image_online_j_forward.ipynb)
+| Topic | Notebooks | Coverage |
+| -- | -: | -- |
+| [Foundations](selected/foundations/) | 3 | Early SSL filtering, representation-health measurements, and forecast baselines. |
+| [Single-image admission](selected/single-image-admission/) | 16 | Image-level filtering, online objective prediction, and learning-rate choices. |
+| [Transition models and MPC](selected/transition-models-and-mpc/) | 50 | Action-response forecasts, rate rollouts, paired plans, and predictor benchmarks. |
+| [Capability and action response](selected/capability-and-response/) | 20 | Representation retention, delayed benefit, and budget-matched adaptation. |
+| [Health-guided replay](selected/health-guided-replay/) | 16 | Replay composition, memory banks, and health-constrained update allocation. |
+| [O3 control](selected/o3-control/) | 37 | O3 action selection, replay controls, distribution shifts, and model-component allocation. |
+| [DINO](selected/dino/) | 23 | Teacher and student timescales, adaptation depth, and semantic acquisition. |
+| [Masked autoencoders](selected/mae/) | 37 | MAE reconstruction, geometry, counterfactual forecasts, and multi-step control. |
+| [SimSiam and temporal learning](selected/simsiam-and-temporal/) | 16 | SimSiam objectives, within-clip forecasts, and object correspondence. |
+| [Semantic adaptation](selected/semantic-adaptation/) | 23 | Learnability, retention, replay attribution, and transfer across regimes. |
+
+Each topic index lists the notebooks by experiment ID or filename. Keep the experiment ID in the filename when adding a
+notebook.

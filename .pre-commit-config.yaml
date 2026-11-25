@@ -5,8 +5,13 @@ repos:
     rev: v5.0.0
     hooks:
       - id: check-added-large-files
-        # Curated notebooks embed plots; cap every committed file at 5 MiB.
         args: ['--maxkb=5120']
+        exclude: ^notebooks/selected/[^/]+/[^/]+\.ipynb$
+      - id: check-added-large-files
+        name: check selected notebook sizes
+        # Saved notebooks embed figures needed for review on GitHub.
+        args: ['--maxkb=10240']
+        files: ^notebooks/selected/[^/]+/[^/]+\.ipynb$
       - id: check-ast
       - id: check-builtin-literals
       - id: check-case-conflict
@@ -62,9 +67,10 @@ repos:
     rev: v0.12.7
     hooks:
       - id: ruff-format
-        exclude: ^docs/
+        # Keep archived notebook cells as recorded for each experiment.
+        exclude: ^(?:docs/|notebooks/selected/.*\.ipynb$)
       - id: ruff
-        exclude: ^docs/
+        exclude: ^(?:docs/|notebooks/selected/.*\.ipynb$)
 
   - repo: https://github.com/pre-commit/mirrors-mypy
     rev: v1.17.1

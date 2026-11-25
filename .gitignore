@@ -120,9 +120,9 @@ Thumbs.db
 profile_default/
 ipython_config.py
 
-# This repository publishes only the curated notebooks.
+# Publish research notebooks from the topic folders.
 *.ipynb
-!/notebooks/selected/*.ipynb
+!/notebooks/selected/*/*.ipynb
 
 # Local datasets, downloads and experiment artifacts stay outside Git.
 /datasets/

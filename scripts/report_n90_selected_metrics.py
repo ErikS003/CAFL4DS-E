@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "outputs/single-image-heuristic/20261025-online-admission"
 OFFLINE = ROOT / "outputs/single-image-heuristic/20261024-no-rollback"
 BRANCH = Path("trajectories/fresh_00/seed_5003/heuristic")
-DESTINATION = ROOT / "notebooks/selected/91_single_image_selected_metrics.ipynb"
+DESTINATION = ROOT / "notebooks/selected/single-image-admission/91_single_image_selected_metrics.ipynb"
 METRICS = [
     ("linear_accuracy_balanced", "Balanced linear accuracy (%)"),
     ("selector_rank", "RankMe"),
