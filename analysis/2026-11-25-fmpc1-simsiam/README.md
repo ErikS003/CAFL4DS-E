@@ -76,4 +76,6 @@ globally permutes the stream's frame occurrences and trains without replay. [Ran
 and [offline reference runner](run_main_3seed_c0p75_baselines.py).
 
 GPU runs can vary with hardware and library versions. The saved reference runs are the inputs used to regenerate the
-published results.
+published results. On an RTX 2080 verification rerun of s16 seed 1, the controller and update-matched Rand-Spread
+with 50% replay reproduced every per-block update count. Controller FT20 reproduced at 57.23%. The randomized arm
+reached 56.28% in the rerun and 56.00% in the reference run.
