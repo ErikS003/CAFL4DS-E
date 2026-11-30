@@ -153,3 +153,7 @@ ipython_config.py
 .agents/
 .codex/
 .claude/
+
+# Exact head-only initialization for the five-seed streaming reproduction.
+!/analysis/2026-11-25-fmpc1-simsiam/training_inputs/phase-a-settled-heads.pt
+!/analysis/2026-11-25-fmpc1-simsiam/figures/fig47_main_5seed_c0p75_comparison.png

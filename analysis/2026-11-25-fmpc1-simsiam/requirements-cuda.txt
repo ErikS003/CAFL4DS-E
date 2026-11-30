@@ -1,0 +1,7 @@
+-r requirements-cpu.txt
+hydra-core==1.3.2
+loguru==0.7.3
+omegaconf==2.3.0
+pillow==12.3.0
+python-dateutil==2.9.0.post0
+scikit-learn==1.9.0
