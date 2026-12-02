@@ -232,6 +232,7 @@ def execute_subsampled_block(
     aug_seed_base: int,
     select_seed: int,
     use_priority: bool,
+    priority_candidates: tuple[np.ndarray, np.ndarray] | None = None,
 ) -> dict[str, Any]:
     sel_rng = np.random.default_rng(select_seed)
     active_buf = buf_dedup if buf_dedup is not None else buf_naive
@@ -240,6 +241,7 @@ def execute_subsampled_block(
     n_rep_per_step = int(round(core.BATCH_SIZE * replay_ratio))
     n_cur_per_step = core.BATCH_SIZE - n_rep_per_step
     actual_steps = min(int(n_steps), int(n_batches_avail))
+    candidate_idx, candidate_scores = priority_candidates if priority_candidates is not None else (sub_idx, scores_sub)
 
     losses: list[float] = []
     t_train = 0.0
@@ -247,13 +249,13 @@ def execute_subsampled_block(
         cur_slots: list[np.ndarray] = []
         if n_cur_per_step > 0:
             need_cur = actual_steps * n_cur_per_step
-            if use_priority and sub_idx is not None and scores_sub is not None:
-                ranked_sub = sub_idx[np.argsort(-scores_sub, kind="stable")]
+            if use_priority and candidate_idx is not None and candidate_scores is not None:
+                ranked_sub = candidate_idx[np.argsort(-candidate_scores, kind="stable")]
                 if need_cur <= len(ranked_sub):
                     chosen = ranked_sub[:need_cur].copy()
                 else:
                     in_sub = np.zeros(len(all_imgs), dtype=bool)
-                    in_sub[sub_idx] = True
+                    in_sub[candidate_idx] = True
                     rest = np.flatnonzero(~in_sub)
                     extra_n = min(need_cur - len(ranked_sub), len(rest))
                     extra = sel_rng.choice(rest, size=extra_n, replace=False) if extra_n > 0 else np.array([], dtype=np.int64)

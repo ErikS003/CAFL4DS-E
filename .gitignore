@@ -157,3 +157,7 @@ ipython_config.py
 # Exact head-only initialization for the five-seed streaming reproduction.
 !/analysis/2026-11-25-fmpc1-simsiam/training_inputs/phase-a-settled-heads.pt
 !/analysis/2026-11-25-fmpc1-simsiam/figures/fig47_main_5seed_c0p75_comparison.png
+!/analysis/2026-11-25-fmpc1-simsiam/figures/fig4[89]_c0p75_5seed_*.png
+!/analysis/2026-11-25-fmpc1-simsiam/figures/fig50_c0p75_5seed_s16_trajectories.png
+!/analysis/2026-11-25-fmpc1-simsiam/followups/figures/**/*.png
+!/analysis/2026-11-25-fmpc1-simsiam/followups/results/cross_stream_robustness/stream_timeline*.png

@@ -1,5 +1,9 @@
 # Health-guided streaming SSL
 
+The [follow-up experiments](followups/README.md) include compute-matched comparisons, sensitivity
+sweeps, and cross-stream robustness. P1.2.1 and s16 use different arrival schedules with shared source
+footage. About 95% of the unique s16 input filenames also occur in P1.2.1.
+
 Five paired seeds (1–5) compare ten arms on P1.2.1, the 55-block driving stream, and s16, the 16-block dwell stress
 stream. The main controller uses constant compute cost `c=0.75`, 128 scoring frames per block, and 50% replay after
 Block 0. This package covers the November 30, 2026 five-seed comparison.

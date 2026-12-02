@@ -1,0 +1,10 @@
+{
+  "R4": {
+    "receipt": "results/t4_final_5seed/ablations_abc/s16_s1/r4_nosat_c0p75.json",
+    "original_sha256": "58622cf7f6c5e5ea95b02eb7b76f3aa4b686c5e916fdadcd2ad8e6f9b3500e32"
+  },
+  "R5": {
+    "receipt": "results/t4_final_5seed/ablations_abc/s16_s1/r5_nosat_c0p75.json",
+    "original_sha256": "c77b8666ae7fada51558be5c43d5b09ff0ae8dde655267f005a99be5e9ac8800"
+  }
+}

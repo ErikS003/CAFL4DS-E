@@ -1,0 +1,68 @@
+{
+  "Frozen": {
+    "policy": "frozen"
+  },
+  "Full pass": {
+    "policy": "full_pass",
+    "replay": 0
+  },
+  "R3b": {
+    "policy": "fixed",
+    "updates": "development_selected",
+    "grid": [
+      4,
+      8,
+      16,
+      24,
+      32
+    ]
+  },
+  "R4-A": {
+    "policy": "mpc",
+    "health": false,
+    "c": 0.75
+  },
+  "R4-B": {
+    "policy": "mpc",
+    "health": false,
+    "c": "development_selected",
+    "grid": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+    ]
+  },
+  "R5": {
+    "policy": "mpc",
+    "health": true,
+    "c": 0.75
+  },
+  "adaptive_shared": {
+    "score_frames": 128,
+    "batch_size": 32,
+    "replay_after_first_block": 0.5,
+    "action_grid": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32
+    ],
+    "saturation_scaling": false
+  },
+  "selection": {
+    "streams": [
+      "D1",
+      "D2"
+    ],
+    "primary": "mean endpoint FT20 on development queries",
+    "tie_breakers": [
+      "fewer mean gradient updates",
+      "smaller numeric candidate"
+    ]
+  }
+}
